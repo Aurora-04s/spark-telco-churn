@@ -1,0 +1,10 @@
+# 安装必需的 Python 包
+pip install pyspark==2.4.8
+pip install happybase          # HBase Python客户端
+pip install matplotlib==3.3.4  # 数据可视化
+pip install seaborn==0.11.2    # 图表美化
+pip install numpy==1.19.5
+pip install pandas==1.1.5
+pip install kafka-python==2.0.2 # Kafka客户端
+pip install python-docx        # Word报告生成
+pip install python-pptx        # PPT生成
